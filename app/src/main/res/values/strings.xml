@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Lab25</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+
+    <string name="pos_button_change">Изменить</string>
+    <string name="pos_button_add">Добавить</string>
+    <string name="empty_fields_toast">Поля не должны быть пустые</string>
+</resources>
